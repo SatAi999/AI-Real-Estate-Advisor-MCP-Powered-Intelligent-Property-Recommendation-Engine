@@ -1,0 +1,61 @@
+property_id,city,locality,price,area_sqft,bedrooms,bathrooms,amenities,property_type,furnishing,proximity_score
+P001,Mumbai,Andheri West,8500000,1250,3,2,"Gym,Parking,Swimming Pool,Security,Garden",Apartment,Semi-Furnished,8.5
+P002,Mumbai,Bandra East,12500000,1800,4,3,"Gym,Parking,Swimming Pool,Security,Club House,Park",Apartment,Fully-Furnished,9.2
+P003,Mumbai,Powai,6500000,950,2,2,"Parking,Security,Garden,Children Play Area",Apartment,Unfurnished,7.8
+P004,Mumbai,Goregaon West,5500000,850,2,1,"Gym,Parking,Security",Apartment,Semi-Furnished,7.2
+P005,Mumbai,Worli,25000000,3200,5,4,"Gym,Parking,Swimming Pool,Security,Club House,Garden,Spa,Concierge",Villa,Fully-Furnished,9.8
+P006,Bangalore,Whitefield,7200000,1400,3,2,"Gym,Parking,Swimming Pool,Security,Garden,Power Backup",Apartment,Semi-Furnished,8.1
+P007,Bangalore,Koramangala,9500000,1600,3,3,"Gym,Parking,Swimming Pool,Security,Club House,Garden",Apartment,Fully-Furnished,9.0
+P008,Bangalore,Electronic City,4500000,1100,2,2,"Parking,Security,Garden,Power Backup",Apartment,Unfurnished,6.9
+P009,Bangalore,Indiranagar,11000000,1900,4,3,"Gym,Parking,Swimming Pool,Security,Club House,Park,Yoga Room",Apartment,Fully-Furnished,9.3
+P010,Bangalore,Sarjapur Road,8500000,2500,4,3,"Gym,Parking,Swimming Pool,Security,Garden,Children Play Area",Villa,Semi-Furnished,7.9
+P011,Delhi,Dwarka,6800000,1300,3,2,"Gym,Parking,Security,Garden,Power Backup",Apartment,Semi-Furnished,7.5
+P012,Delhi,Rohini,5200000,1050,2,2,"Parking,Security,Garden",Apartment,Unfurnished,7.0
+P013,Delhi,Greater Kailash,18500000,2400,4,4,"Gym,Parking,Swimming Pool,Security,Club House,Garden,Spa",Villa,Fully-Furnished,9.5
+P014,Delhi,Vasant Kunj,9200000,1650,3,3,"Gym,Parking,Swimming Pool,Security,Garden,Power Backup",Apartment,Semi-Furnished,8.7
+P015,Delhi,Noida Extension,3800000,950,2,1,"Parking,Security,Power Backup",Apartment,Unfurnished,6.5
+P016,Pune,Hinjewadi,5500000,1200,2,2,"Gym,Parking,Security,Garden,Power Backup",Apartment,Semi-Furnished,7.8
+P017,Pune,Koregaon Park,8700000,1550,3,3,"Gym,Parking,Swimming Pool,Security,Club House",Apartment,Fully-Furnished,8.9
+P018,Pune,Wakad,4200000,980,2,2,"Parking,Security,Garden",Apartment,Unfurnished,7.1
+P019,Pune,Baner,6900000,1380,3,2,"Gym,Parking,Swimming Pool,Security,Garden,Children Play Area",Apartment,Semi-Furnished,8.2
+P020,Pune,Magarpatta,7500000,1450,3,2,"Gym,Parking,Swimming Pool,Security,Club House,Garden,Power Backup",Apartment,Semi-Furnished,8.5
+P021,Hyderabad,Gachibowli,6200000,1350,3,2,"Gym,Parking,Security,Garden,Power Backup",Apartment,Semi-Furnished,8.0
+P022,Hyderabad,HITEC City,8900000,1700,3,3,"Gym,Parking,Swimming Pool,Security,Club House,Garden",Apartment,Fully-Furnished,8.8
+P023,Hyderabad,Kondapur,5800000,1250,2,2,"Gym,Parking,Security,Garden",Apartment,Semi-Furnished,7.7
+P024,Hyderabad,Banjara Hills,15500000,2200,4,4,"Gym,Parking,Swimming Pool,Security,Club House,Garden,Spa,Library",Villa,Fully-Furnished,9.6
+P025,Hyderabad,Madhapur,7100000,1420,3,2,"Gym,Parking,Swimming Pool,Security,Garden,Power Backup",Apartment,Semi-Furnished,8.3
+P026,Mumbai,Malad West,4800000,780,2,1,"Parking,Security,Garden",Apartment,Unfurnished,6.8
+P027,Mumbai,Thane West,5200000,1050,2,2,"Gym,Parking,Security,Power Backup",Apartment,Semi-Furnished,7.3
+P028,Mumbai,Kandivali East,4200000,850,1,1,"Parking,Security",Apartment,Unfurnished,6.5
+P029,Bangalore,HSR Layout,8200000,1550,3,2,"Gym,Parking,Swimming Pool,Security,Garden,Children Play Area",Apartment,Semi-Furnished,8.6
+P030,Bangalore,Marathahalli,5900000,1180,2,2,"Gym,Parking,Security,Power Backup",Apartment,Semi-Furnished,7.6
+P031,Delhi,Pitampura,5800000,1120,2,2,"Parking,Security,Garden,Power Backup",Apartment,Unfurnished,7.2
+P032,Delhi,Janakpuri,6500000,1280,3,2,"Gym,Parking,Security,Garden",Apartment,Semi-Furnished,7.7
+P033,Pune,Kharadi,6100000,1300,3,2,"Gym,Parking,Security,Garden,Swimming Pool",Apartment,Semi-Furnished,7.9
+P034,Pune,Viman Nagar,7800000,1480,3,3,"Gym,Parking,Swimming Pool,Security,Club House,Garden",Apartment,Fully-Furnished,8.4
+P035,Hyderabad,Miyapur,4900000,1080,2,2,"Parking,Security,Garden,Power Backup",Apartment,Unfurnished,7.0
+P036,Mumbai,Lower Parel,16500000,2100,4,3,"Gym,Parking,Swimming Pool,Security,Club House,Garden,Concierge",Apartment,Fully-Furnished,9.4
+P037,Bangalore,Bellandur,6800000,1350,3,2,"Gym,Parking,Security,Swimming Pool,Garden",Apartment,Semi-Furnished,8.0
+P038,Delhi,Saket,14200000,2050,4,3,"Gym,Parking,Swimming Pool,Security,Club House,Garden,Spa",Villa,Fully-Furnished,9.2
+P039,Pune,Aundh,7200000,1400,3,2,"Gym,Parking,Swimming Pool,Security,Garden,Children Play Area",Apartment,Semi-Furnished,8.3
+P040,Hyderabad,Kukatpally,5300000,1150,2,2,"Gym,Parking,Security,Garden",Apartment,Semi-Furnished,7.4
+P041,Mumbai,Borivali West,4500000,920,2,1,"Parking,Security,Garden",Apartment,Unfurnished,6.7
+P042,Bangalore,Yelahanka,4100000,1020,2,2,"Parking,Security,Power Backup",Apartment,Unfurnished,6.6
+P043,Delhi,Lajpat Nagar,8900000,1580,3,3,"Gym,Parking,Security,Garden,Club House",Apartment,Semi-Furnished,8.5
+P044,Pune,Pimple Saudagar,5600000,1220,2,2,"Gym,Parking,Security,Garden",Apartment,Semi-Furnished,7.5
+P045,Hyderabad,Manikonda,5100000,1100,2,2,"Parking,Security,Garden,Power Backup",Apartment,Unfurnished,7.1
+P046,Mumbai,Churchgate,22000000,2800,4,4,"Gym,Parking,Swimming Pool,Security,Club House,Garden,Spa,Concierge,Library",Villa,Fully-Furnished,9.9
+P047,Bangalore,JP Nagar,6400000,1280,3,2,"Gym,Parking,Security,Garden,Swimming Pool",Apartment,Semi-Furnished,7.8
+P048,Delhi,Hauz Khas,12500000,1850,3,3,"Gym,Parking,Swimming Pool,Security,Club House,Garden",Apartment,Fully-Furnished,9.1
+P049,Pune,Pashan,4700000,1050,2,2,"Parking,Security,Garden,Power Backup",Apartment,Unfurnished,7.0
+P050,Hyderabad,Financial District,9800000,1750,3,3,"Gym,Parking,Swimming Pool,Security,Club House,Garden,Concierge",Apartment,Fully-Furnished,9.0
+P051,Mumbai,Juhu,19500000,2400,4,4,"Gym,Parking,Swimming Pool,Security,Club House,Garden,Beach Access,Spa",Villa,Fully-Furnished,9.7
+P052,Bangalore,Jayanagar,7600000,1420,3,2,"Gym,Parking,Security,Garden,Swimming Pool",Apartment,Semi-Furnished,8.2
+P053,Delhi,Connaught Place,21000000,2600,4,4,"Gym,Parking,Swimming Pool,Security,Club House,Garden,Spa,Concierge",Villa,Fully-Furnished,9.8
+P054,Pune,Hadapsar,3900000,950,2,1,"Parking,Security,Power Backup",Apartment,Unfurnished,6.6
+P055,Hyderabad,Shamshabad,3500000,880,2,1,"Parking,Security",Apartment,Unfurnished,6.2
+P056,Mumbai,Versova,7800000,1380,3,2,"Gym,Parking,Security,Garden,Swimming Pool",Apartment,Semi-Furnished,8.3
+P057,Bangalore,Bannerghatta Road,5400000,1180,2,2,"Gym,Parking,Security,Garden",Apartment,Semi-Furnished,7.4
+P058,Delhi,Karol Bagh,7200000,1320,3,2,"Parking,Security,Garden,Power Backup",Apartment,Semi-Furnished,7.6
+P059,Pune,Balewadi,6300000,1350,3,2,"Gym,Parking,Swimming Pool,Security,Garden",Apartment,Semi-Furnished,8.0
+P060,Hyderabad,Nizampet,4600000,1020,2,2,"Parking,Security,Garden,Power Backup",Apartment,Unfurnished,6.9

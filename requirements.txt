@@ -1,0 +1,21 @@
+# Core Framework
+streamlit==1.31.0
+pandas==2.2.0
+numpy==1.26.3
+
+# MCP (Model Context Protocol)
+mcp==0.9.0
+
+# Local LLM
+ollama==0.1.6
+
+# Data Visualization
+plotly==5.18.0
+altair==5.2.0
+
+# UI Enhancement
+streamlit-extras==0.3.6
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.6.0
